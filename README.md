@@ -123,7 +123,7 @@ https://github.com/o2-qrz/floating-foundry-ai
 https://github.com/o2-qrz/offgrid-open-micro-wind
 
 Ветряк20
-*****
+****
 https://github.com/o2-qrz/bahes-human-sovereignty-education-/blob/main/README.md
 
 Паровой двигатель21
