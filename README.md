@@ -24,5 +24,9 @@
 
 https://github.com/o2-qrz/ai-spatial-audio-protectorate/blob/main/README.md
 
+****
+https://github.com/o2-qrz/bahes-human-sovereignty-education
+
+
 
 *****
